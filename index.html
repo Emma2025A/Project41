@@ -1,0 +1,113 @@
+<html>
+    <head>
+        <title>Pizza - ousel images</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+            section {
+                max-width: 1340px;
+                margin: 50px auto;
+                position: relative;
+            }
+            .mySlides {
+                height: 500px;
+                width: 750px;
+                display: none;
+                object-fit: cover;
+                margin: 0 auto;
+            }
+            body, html {
+                height: 100%;
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .pimg1,.pimg3 {
+                position: relative;
+                opacity: 0.75;
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+            .pimg1 {
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI3LtLsZfHGwFquEFBCri12rQ4PI16K84_DA&s');
+                min-height: 100vh;
+            }
+            .pimg3 {
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_hy5T5aeJsAbLiG6e9217ODTMPiao42gnHw&s');
+                min-height: 400px;
+            }
+            .ptext {
+                position: absolute;
+                top: 50%;
+                width: 100%;
+                text-align: center;
+                color: #000;
+                font-size: 27px;
+                letter-spacing: 8px;
+                text-transform: uppercase;
+                transform: translateY(-50%);
+            }
+            .ptext .border {
+                background-color: #111;
+                color: #fff;
+                padding: 20px;
+            }
+            .ptext .border.trans {
+                background-color: transparent;
+            }
+            .section {
+                text-align: center;
+                padding: 60px 30px;
+            }
+            .section-dark {
+                background-color: #282e34;
+                color: #ddd;
+            }
+            #fishy {
+                background-image: url("https://codingal.s3.amazonaws.com/media/userdata/992984/avatars/carprof0345f2a-81ea-49af-a34b-0fd2c1995154.jpg");
+                opacity: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <section id="fishy"
+        <!--This is continuation of project39-->
+        <h1>Carousel movie</h1>
+        <section> 
+            <img class="mySlides" src="data:image/jpeg;base64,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"> 
+            <img class="mySlides" src="https://cdn.vectorstock.com/i/500p/02/18/colorful-pizza-cartoon-vector-54460218.jpg"> 
+            <img class="mySlides" src="data:image/jpeg;base64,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">
+            <img class="mySlides" src="data:image/jpeg;base64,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">
+            <img class="mySlides" src="https://lh3.googleusercontent.com/p/AF1QipMGXrbHinGcwTA8zwIfbA8X6vA_LxA4SaLBSfJI=w92-h92-n-k-no">
+        </section>
+        <p style="text-align: center; font-size: 100px;">Look here!</p>
+        <section style="text-align: center; font-size: 65px;"> 
+            <div class="mySlides">Me love pizza!</div>
+            <div class="mySlides">Pizza love me!</div>
+            <div class="mySlides">Carol loves pizza!</div>
+            <div class="mySlides">Pizza loves Carol! </div>
+            <div class="mySlides">We all like pizza!</div>
+        </section>
+        <script src="script.js"></script>
+    </section>
+        <div class="pimg1">
+            <div class="ptext">
+                <span class="border trans"><b>Cheese</b> or <b>plane</b></span>
+            </div>
+        </div>
+        <div>
+            <section class="section section-dark">
+                <h2>Choose your choice.</h2>
+                <p>Cheese or plane. They generate by cooking, and have survived by human prsence for generations. They have bonded and amended relations and World Wars for decades without a single acknowledgement for years, and served greatly alongside us all, in one way or another. So which do you fancy?</p>
+            </section>
+        </div>
+        <div class="pimg3">
+            <div class="ptext">
+                <span class="border trans">Thank you for visiting.</span>
+            </div>
+        </div>
+    </body>
+</html>
